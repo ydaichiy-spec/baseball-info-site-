@@ -1,0 +1,64 @@
+# Dependencies
+node_modules/
+npm-debug.log*
+
+# Environment variables
+.env*
+!.env.example
+
+# Logs
+logs/*.log
+!logs/.gitkeep
+
+# Cache
+.cache/
+redis-*.rdb
+
+# Runtime data
+pids/
+*.pid
+*.seed
+*.pid.lock
+
+# Coverage
+coverage/
+*.lcov
+.nyc_output
+
+# Build directories
+build/
+dist/
+out/
+
+# Temporary folders
+tmp/
+temp/
+.tmp/
+
+# OS generated files
+.DS_Store
+Thumbs.db
+
+# IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# AWS
+.aws/
+.elasticbeanstalk/
+
+# Baseball-specific temp data
+scraped-data/
+temp-scores/
+backup-data/
+
+# SSL certificates
+*.pem
+*.key
+*.crt
+
+# Database dumps
+*.sql
+*.db

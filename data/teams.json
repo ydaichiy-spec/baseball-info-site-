@@ -1,0 +1,138 @@
+{
+  "central": [
+    {
+      "id": "giants",
+      "name": "読売ジャイアンツ",
+      "short_name": "巨人",
+      "english_name": "Yomiuri Giants",
+      "city": "東京",
+      "stadium": "東京ドーム",
+      "founded": 1934,
+      "colors": ["#FF6600", "#000000"],
+      "logo": "/assets/images/teams/giants.png"
+    },
+    {
+      "id": "tigers",
+      "name": "阪神タイガース", 
+      "short_name": "阪神",
+      "english_name": "Hanshin Tigers",
+      "city": "兵庫",
+      "stadium": "甲子園球場",
+      "founded": 1935,
+      "colors": ["#FFE500", "#000000"],
+      "logo": "/assets/images/teams/tigers.png"
+    },
+    {
+      "id": "carp",
+      "name": "広島東洋カープ",
+      "short_name": "広島", 
+      "english_name": "Hiroshima Carp",
+      "city": "広島",
+      "stadium": "MAZDA Zoom-Zoomスタジアム広島",
+      "founded": 1950,
+      "colors": ["#FF0000", "#FFFFFF"],
+      "logo": "/assets/images/teams/carp.png"
+    },
+    {
+      "id": "baystars",
+      "name": "横浜DeNAベイスターズ",
+      "short_name": "DeNA",
+      "english_name": "Yokohama DeNA BayStars", 
+      "city": "神奈川",
+      "stadium": "横浜スタジアム",
+      "founded": 1950,
+      "colors": ["#0066CC", "#FFFFFF"],
+      "logo": "/assets/images/teams/baystars.png"
+    },
+    {
+      "id": "dragons",
+      "name": "中日ドラゴンズ",
+      "short_name": "中日",
+      "english_name": "Chunichi Dragons",
+      "city": "愛知", 
+      "stadium": "バンテリンドーム ナゴヤ",
+      "founded": 1936,
+      "colors": ["#003DA5", "#FFFFFF"],
+      "logo": "/assets/images/teams/dragons.png"
+    },
+    {
+      "id": "swallows",
+      "name": "東京ヤクルトスワローズ",
+      "short_name": "ヤクルト",
+      "english_name": "Tokyo Yakult Swallows",
+      "city": "東京",
+      "stadium": "明治神宮野球場", 
+      "founded": 1950,
+      "colors": ["#00A0E9", "#000000"],
+      "logo": "/assets/images/teams/swallows.png"
+    }
+  ],
+  "pacific": [
+    {
+      "id": "hawks",
+      "name": "福岡ソフトバンクホークス",
+      "short_name": "ソフトバンク",
+      "english_name": "Fukuoka SoftBank Hawks",
+      "city": "福岡", 
+      "stadium": "PayPayドーム",
+      "founded": 1938,
+      "colors": ["#FFFF00", "#000000"],
+      "logo": "/assets/images/teams/hawks.png"
+    },
+    {
+      "id": "marines",
+      "name": "千葉ロッテマリーンズ",
+      "short_name": "ロッテ",
+      "english_name": "Chiba Lotte Marines",
+      "city": "千葉",
+      "stadium": "ZOZOマリンスタジアム",
+      "founded": 1950,
+      "colors": ["#000080", "#FFFFFF"],
+      "logo": "/assets/images/teams/marines.png"
+    },
+    {
+      "id": "lions", 
+      "name": "埼玉西武ライオンズ",
+      "short_name": "西武",
+      "english_name": "Saitama Seibu Lions",
+      "city": "埼玉",
+      "stadium": "ベルーナドーム",
+      "founded": 1950,
+      "colors": ["#0047AB", "#FFFFFF"],
+      "logo": "/assets/images/teams/lions.png"
+    },
+    {
+      "id": "fighters",
+      "name": "北海道日本ハムファイターズ",
+      "short_name": "日本ハム", 
+      "english_name": "Hokkaido Nippon-Ham Fighters",
+      "city": "北海道",
+      "stadium": "エスコンフィールド HOKKAIDO",
+      "founded": 1946,
+      "colors": ["#00BFFF", "#000000"],
+      "logo": "/assets/images/teams/fighters.png"
+    },
+    {
+      "id": "eagles",
+      "name": "東北楽天ゴールデンイーグルス", 
+      "short_name": "楽天",
+      "english_name": "Tohoku Rakuten Golden Eagles",
+      "city": "宮城",
+      "stadium": "楽天生命パーク宮城",
+      "founded": 2005,
+      "colors": ["#8B0000", "#FFD700"],
+      "logo": "/assets/images/teams/eagles.png"
+    },
+    {
+      "id": "buffaloes",
+      "name": "オリックス・バファローズ",
+      "short_name": "オリックス",
+      "english_name": "Orix Buffaloes", 
+      "city": "大阪",
+      "stadium": "京セラドーム大阪",
+      "founded": 1936,
+      "colors": ["#000080", "#FFD700"],
+      "logo": "/assets/images/teams/buffaloes.png"
+    }
+  ]
+}
